@@ -10,23 +10,5 @@
  
 <br>
  
-<table align="center">
-<tr>
-<td width="58%" valign="top">
- 
-<p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=GIRIDHAR-U-47&theme=dark" alt="GitHub Streak" /></a>
-</p>
- 
-</td>
- 
-<td width="42%" align="center">
- 
-<img src="./portrait.png" width="380" alt="Giridhar - ASCII terminal portrait"/>
- 
-</td>
-</tr>
-</table>
- 
 
  
