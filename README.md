@@ -14,20 +14,9 @@
 <tr>
 <td width="58%" valign="top">
  
-Welcome to my GitHub profile..  
-Here you'll find my projects and contributions to the world of software development.
- 
-I’m looking to collaborate on real-world full stack + AI projects.
- 
-All of my projects are available at:  
-https://github.com/GIRIDHAR-U-47
- 
-Ask me about building full-stack projects, turning ideas into products, business strategy for tech solutions and bringing AI into real-world use cases.
- 
-Fun facts:  
-- My code works… until someone watches me run it.  
-- I’m not lazy, I’m just on energy-saving mode.  
-- My IDE knows more about me than my friends.  
+<p align="center">
+  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=GIRIDHAR-U-47&theme=dark" alt="GitHub Streak" /></a>
+</p>
  
 </td>
  
@@ -39,7 +28,5 @@ Fun facts:
 </tr>
 </table>
  
-<p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=GIRIDHAR-U-47&theme=dark" alt="GitHub Streak" /></a>
-</p>
+
  
