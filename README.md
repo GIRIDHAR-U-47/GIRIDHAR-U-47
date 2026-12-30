@@ -6,7 +6,6 @@
       <br><br>
       <a href="https://giridharu.vercel.app/">Portfolio</a> ·
       <a href="https://www.linkedin.com/in/giridharuppili/">LinkedIn</a> ·
-      <a href="https://leetcode.com/u/uiqupWgoKn/">LeetCode</a>
       <br><br>
       <img src="https://komarev.com/ghpvc/?username=GIRIDHAR-U-47&label=PROFILE+VIEWS&color=30363d&style=flat" alt="Profile Views">
     </td>
