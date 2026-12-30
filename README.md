@@ -4,7 +4,7 @@
     <td width="45%" align="center" valign="middle">
       <img src="./giridhar-wordmark.png" alt="Giridhar" width="280">
       <br><br>
-      <a href="https://giridharu.vercel.app/">Portfolio</a> ·
+       · <a href="https://giridharu.vercel.app/">Portfolio</a> ·
       <a href="https://www.linkedin.com/in/giridharuppili/">LinkedIn</a> ·
       <br><br>
       <img src="https://komarev.com/ghpvc/?username=GIRIDHAR-U-47&label=PROFILE+VIEWS&color=30363d&style=flat" alt="Profile Views">
